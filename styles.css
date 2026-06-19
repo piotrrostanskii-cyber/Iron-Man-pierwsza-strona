@@ -1,0 +1,31 @@
+h1,h2,h3,h4,h5,h6 {
+    color:darkcyan;
+}
+
+#naglowek {
+    color:rgb(20, 38, 171);
+    background-color:darkcyan;
+    text-align:center;
+    padding: 30px;
+    font-family: ARIAL;
+
+
+}
+#baner {
+   background-image: url(https://fastly.picsum.photos/id/737/1200/300.jpg?hmac=DSxTUAAgtkCLAZAVjd3h8UR1RoALMQ19B_gPgnUThSQ);
+   background-size: cover;
+   padding: 60px 20px;
+   text-align: center;
+   color: BLACK;
+
+
+}
+.wpis {
+    width: 80%;                   /* 80% szerokości rodzica */
+    margin: 15px auto;            /* auto = wyśrodkowanie */
+    background-color: #ffffff;
+    border-radius: 8px;           /* zaokrąglone rogi */
+    padding: 15px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);  /* delikatny cień */
+    font-family: 'Helvetica', Arial, sans-serif;
+}
